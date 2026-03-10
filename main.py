@@ -1,7 +1,17 @@
 from fastapi import FastAPI
 import json
 
-app = FastAPI(title="Taller Practico FastAPI")
+app = FastAPI(
+
+              title="API de programacion Agentica - EPII DIURNO",
+              description= "Elaborado por Andres Segura",
+              version="1.0.0.",
+              contact={
+                      "name": "Andres Segura",
+                      "email": afseguraa22@ul.edu.co",
+}
+
+}
 
 # Exercise 1 - Crear variable nombre
 @app.get("/exercise1")
