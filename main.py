@@ -8,11 +8,10 @@ app = FastAPI(
               version="1.0.0.",
               contact={
                       "name": "Andres Segura",
-                      "email": afseguraa22@ul.edu.co",
+                      "email":"afseguraa22@ul.edu.co",
 }
 
-}
-
+)
 # Exercise 1 - Crear variable nombre
 @app.get("/exercise1")
 def exercise1():
